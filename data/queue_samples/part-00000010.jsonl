@@ -81369,3 +81369,555 @@
 {"kind": "job_id_map", "ts": "2026-12-02T16:00:01-08:00", "raw_id": "474994", "job_id": "449944_11697"}
 {"kind": "totals", "ts": "2026-12-02T16:00:01-08:00", "cpus_total": 2176, "gpus_total": 60}
 {"kind": "priority_config", "ts": "2026-12-02T16:00:01-08:00", "gpu_weighted": true}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "475072", "user": "user-554c620c", "lab": "witter-lab", "state": "PENDING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": null, "wait_seconds": 42, "reason": "BeginTime", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "475016", "user": "user-554c620c", "lab": "witter-lab", "state": "PENDING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": null, "wait_seconds": 1277, "reason": "BeginTime", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "369838", "user": "user-554c620c", "lab": "witter-lab", "state": "PENDING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": null, "wait_seconds": 4672756, "reason": "Dependency", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "369837", "user": "user-554c620c", "lab": "witter-lab", "state": "PENDING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": null, "wait_seconds": 4672756, "reason": "Dependency", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "369816", "user": "user-554c620c", "lab": "witter-lab", "state": "PENDING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": null, "wait_seconds": 4672756, "reason": "DependencyNeverSatisfied", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "458778_[5-6]", "user": "user-554c620c", "lab": "witter-lab", "state": "PENDING", "cpus": 4, "gpus": 4, "gpus_scope": "job", "node": null, "wait_seconds": 365607, "reason": "JobHeldUser", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "458807_[0]", "user": "user-554c620c", "lab": "witter-lab", "state": "PENDING", "cpus": 4, "gpus": 4, "gpus_scope": "job", "node": null, "wait_seconds": 364705, "reason": "JobHeldUser", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "450099_[0]", "user": "user-554c620c", "lab": "witter-lab", "state": "PENDING", "cpus": 4, "gpus": 4, "gpus_scope": "job", "node": null, "wait_seconds": 428877, "reason": "JobHeldUser", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "450098_[0-5]", "user": "user-554c620c", "lab": "witter-lab", "state": "PENDING", "cpus": 4, "gpus": 4, "gpus_scope": "job", "node": null, "wait_seconds": 428877, "reason": "JobHeldUser", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "447366_[0]", "user": "user-554c620c", "lab": "witter-lab", "state": "PENDING", "cpus": 4, "gpus": 4, "gpus_scope": "job", "node": null, "wait_seconds": 456013, "reason": "JobHeldUser", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "447213_[2-3]", "user": "user-554c620c", "lab": "witter-lab", "state": "PENDING", "cpus": 4, "gpus": 4, "gpus_scope": "job", "node": null, "wait_seconds": 475958, "reason": "JobHeldUser", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474396_1", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474396_2", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474396_3", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474396_4", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474396_5", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474396_6", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474396_7", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474396_8", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474396_9", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474396_10", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474396_11", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474396_12", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474396_13", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474396_14", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474396_15", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474396_16", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474396_17", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474396_18", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474396_19", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474396_20", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474396_21", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu12", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474396_22", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu12", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474396_23", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu12", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474396_24", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu12", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474396_25", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu12", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474363_4", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474363_5", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474363_6", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474363_7", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474363_8", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474363_9", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474363_10", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474363_11", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474363_12", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474363_13", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474363_14", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474363_15", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474363_16", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474363_17", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474363_18", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474363_19", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474363_20", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474363_21", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474363_22", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474363_23", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474363_24", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474363_25", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474363_1", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 0, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474363_2", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 0, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474363_3", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 0, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474336_2", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474336_3", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474336_4", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474336_5", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474336_6", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474336_7", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474336_8", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474336_9", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474336_10", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474336_11", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474336_12", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474336_13", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474336_14", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474336_15", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474336_16", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474336_17", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474336_18", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474336_19", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474336_20", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474336_21", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474336_22", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474336_23", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474336_24", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474336_25", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "474336_1", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 0, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469913_1", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469913_2", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469913_3", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469913_4", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469913_5", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469913_6", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469913_7", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469913_8", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469913_9", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469913_10", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469913_11", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469913_12", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469913_13", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469913_14", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469913_15", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469913_16", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469913_17", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469913_18", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469913_19", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469913_20", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469913_21", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469913_22", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469913_23", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469913_24", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469913_25", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469888_2", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469888_3", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469888_4", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469888_5", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469888_6", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469888_7", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469888_8", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469888_9", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469888_10", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469888_11", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469888_12", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469888_13", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469888_14", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469888_15", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469888_16", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469888_17", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469888_18", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469888_19", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469888_20", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469888_21", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469888_22", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469888_23", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469888_24", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469888_25", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469888_1", "user": "user-40b4d372", "lab": "ibarragarciapadilla-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 0, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469978_0", "user": "user-554c620c", "lab": "witter-lab", "state": "RUNNING", "cpus": 4, "gpus": 4, "gpus_scope": "job", "node": "gpu12", "wait_seconds": 109768, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "469976_0", "user": "user-554c620c", "lab": "witter-lab", "state": "RUNNING", "cpus": 4, "gpus": 4, "gpus_scope": "job", "node": "gpu15", "wait_seconds": 91648, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "458778_3", "user": "user-554c620c", "lab": "witter-lab", "state": "RUNNING", "cpus": 4, "gpus": 4, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 344631, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "458778_4", "user": "user-554c620c", "lab": "witter-lab", "state": "RUNNING", "cpus": 4, "gpus": 4, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 344631, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_[71-99,11744-16379]", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "PENDING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": null, "wait_seconds": 430344, "reason": "JobArrayTaskLimit", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "472358_[739-11699%100]", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "PENDING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": null, "wait_seconds": 69608, "reason": "QOSMaxJobsPerUserLimit", "priority": 1853, "age": 803, "fairshare": 21, "jobsize": 30}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "439300_[977-6409%100]", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "PENDING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": null, "wait_seconds": 855413, "reason": "JobHeldUser", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11743", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 430182, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11742", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 430175, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11741", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 430139, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11740", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 430127, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11739", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 430116, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11738", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 430092, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11737", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 430031, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11736", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 430015, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11735", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 429997, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11733", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 429837, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11734", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 429837, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11732", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 429834, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11731", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 429783, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11730", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 429741, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11729", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 429713, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11728", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 429657, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11727", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 429600, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11726", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 429544, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11725", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 429517, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11724", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 429488, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11723", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 429479, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11722", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 429468, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11721", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 429416, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11720", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 429353, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11719", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 429313, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11718", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 429299, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11717", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 429225, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11716", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 429197, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11715", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 429133, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11714", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 429099, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11713", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 429067, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11712", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 429033, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11711", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 429022, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11710", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 428962, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11709", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 428955, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11708", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 428895, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11707", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 428873, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11706", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 428846, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11705", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 428808, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11704", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 428805, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11703", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 428725, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11702", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 428655, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11701", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 428648, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11700", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 428639, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11699", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 428596, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11696", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 428486, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11695", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 428469, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11694", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 428448, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11693", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 428416, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11692", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 428413, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11691", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 428345, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11690", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 428323, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11689", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 428284, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11688", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 428268, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11687", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 428259, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11686", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 428212, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11685", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 428161, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11684", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 428157, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11683", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 428145, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11682", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 428089, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11681", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 428059, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11680", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 428056, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11675", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 427899, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11674", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 427890, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11673", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 427855, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11672", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 427751, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11671", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 427748, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11670", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 427745, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11669", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 427742, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11668", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 427673, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11667", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 427654, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11666", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 427641, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11665", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 427629, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11664", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 427598, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11663", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 427524, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11661", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 427485, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11662", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 427485, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11654", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 427284, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11653", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 427281, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11652", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 427248, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11651", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 427200, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11650", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 427196, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11649", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 427185, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11648", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 427175, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11647", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 427172, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11646", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 427130, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11645", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 427114, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11644", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 427049, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11643", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 427030, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11642", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 427018, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11633", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 426781, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11632", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 426726, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11631", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 426700, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11630", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 426699, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11629", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 426667, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11628", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 426645, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11627", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 426640, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11626", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 426597, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11612", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 426212, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "449944_11611", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 426173, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "472358_738", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 69494, "reason": "None", "priority": 1853, "age": 803, "fairshare": 21, "jobsize": 30}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "472358_737", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 69488, "reason": "None", "priority": 1853, "age": 803, "fairshare": 21, "jobsize": 30}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "472358_736", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 69482, "reason": "None", "priority": 1853, "age": 803, "fairshare": 21, "jobsize": 30}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "472358_735", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 68999, "reason": "None", "priority": 1853, "age": 803, "fairshare": 21, "jobsize": 30}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "472358_728", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 68974, "reason": "None", "priority": 1853, "age": 803, "fairshare": 21, "jobsize": 30}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "472358_727", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 68778, "reason": "None", "priority": 1853, "age": 803, "fairshare": 21, "jobsize": 30}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "472358_726", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 68495, "reason": "None", "priority": 1853, "age": 803, "fairshare": 21, "jobsize": 30}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "472358_725", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 68431, "reason": "None", "priority": 1853, "age": 803, "fairshare": 21, "jobsize": 30}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "472358_724", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 68107, "reason": "None", "priority": 1853, "age": 803, "fairshare": 21, "jobsize": 30}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "472358_723", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 67878, "reason": "None", "priority": 1853, "age": 803, "fairshare": 21, "jobsize": 30}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "472358_722", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 67680, "reason": "None", "priority": 1853, "age": 803, "fairshare": 21, "jobsize": 30}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "472358_721", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 67456, "reason": "None", "priority": 1853, "age": 803, "fairshare": 21, "jobsize": 30}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "472358_720", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 67381, "reason": "None", "priority": 1853, "age": 803, "fairshare": 21, "jobsize": 30}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "472358_719", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 67281, "reason": "None", "priority": 1853, "age": 803, "fairshare": 21, "jobsize": 30}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "472358_718", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 66785, "reason": "None", "priority": 1853, "age": 803, "fairshare": 21, "jobsize": 30}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "472358_717", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 66766, "reason": "None", "priority": 1853, "age": 803, "fairshare": 21, "jobsize": 30}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "472358_716", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 66736, "reason": "None", "priority": 1853, "age": 803, "fairshare": 21, "jobsize": 30}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "472358_715", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 66389, "reason": "None", "priority": 1853, "age": 803, "fairshare": 21, "jobsize": 30}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "472358_707", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 66232, "reason": "None", "priority": 1853, "age": 803, "fairshare": 21, "jobsize": 30}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "472358_706", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 66016, "reason": "None", "priority": 1853, "age": 803, "fairshare": 21, "jobsize": 30}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "472358_705", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 65795, "reason": "None", "priority": 1853, "age": 803, "fairshare": 21, "jobsize": 30}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "472358_704", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 65544, "reason": "None", "priority": 1853, "age": 803, "fairshare": 21, "jobsize": 30}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "472358_703", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 65353, "reason": "None", "priority": 1853, "age": 803, "fairshare": 21, "jobsize": 30}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "472358_702", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 65050, "reason": "None", "priority": 1853, "age": 803, "fairshare": 21, "jobsize": 30}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "472358_701", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 65003, "reason": "None", "priority": 1853, "age": 803, "fairshare": 21, "jobsize": 30}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "472358_700", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 64841, "reason": "None", "priority": 1853, "age": 803, "fairshare": 21, "jobsize": 30}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "472358_686", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 63503, "reason": "None", "priority": 1853, "age": 803, "fairshare": 21, "jobsize": 30}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "472358_685", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 63360, "reason": "None", "priority": 1853, "age": 803, "fairshare": 21, "jobsize": 30}
+{"ts": "2026-12-02T16:30:01-08:00", "job_id": "475036_0", "user": "user-e67a8f7c", "lab": "zhuang-lab", "state": "RUNNING", "cpus": 4, "gpus": 4, "gpus_scope": "job", "node": "gpu01", "wait_seconds": 0, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"kind": "gpu_bind", "ts": "2026-12-02T16:30:01-08:00", "job_id": "458778_3", "node": "gpu09", "gpu_idx": 0}
+{"kind": "gpu_bind", "ts": "2026-12-02T16:30:01-08:00", "job_id": "458778_3", "node": "gpu09", "gpu_idx": 1}
+{"kind": "gpu_bind", "ts": "2026-12-02T16:30:01-08:00", "job_id": "458778_3", "node": "gpu09", "gpu_idx": 2}
+{"kind": "gpu_bind", "ts": "2026-12-02T16:30:01-08:00", "job_id": "458778_3", "node": "gpu09", "gpu_idx": 3}
+{"kind": "gpu_bind", "ts": "2026-12-02T16:30:01-08:00", "job_id": "469976_0", "node": "gpu15", "gpu_idx": 0}
+{"kind": "gpu_bind", "ts": "2026-12-02T16:30:01-08:00", "job_id": "469976_0", "node": "gpu15", "gpu_idx": 1}
+{"kind": "gpu_bind", "ts": "2026-12-02T16:30:01-08:00", "job_id": "469976_0", "node": "gpu15", "gpu_idx": 2}
+{"kind": "gpu_bind", "ts": "2026-12-02T16:30:01-08:00", "job_id": "469976_0", "node": "gpu15", "gpu_idx": 3}
+{"kind": "gpu_bind", "ts": "2026-12-02T16:30:01-08:00", "job_id": "469978_0", "node": "gpu12", "gpu_idx": 0}
+{"kind": "gpu_bind", "ts": "2026-12-02T16:30:01-08:00", "job_id": "469978_0", "node": "gpu12", "gpu_idx": 1}
+{"kind": "gpu_bind", "ts": "2026-12-02T16:30:01-08:00", "job_id": "469978_0", "node": "gpu12", "gpu_idx": 2}
+{"kind": "gpu_bind", "ts": "2026-12-02T16:30:01-08:00", "job_id": "469978_0", "node": "gpu12", "gpu_idx": 3}
+{"kind": "gpu_bind", "ts": "2026-12-02T16:30:01-08:00", "job_id": "458778_4", "node": "gpu10", "gpu_idx": 0}
+{"kind": "gpu_bind", "ts": "2026-12-02T16:30:01-08:00", "job_id": "458778_4", "node": "gpu10", "gpu_idx": 1}
+{"kind": "gpu_bind", "ts": "2026-12-02T16:30:01-08:00", "job_id": "458778_4", "node": "gpu10", "gpu_idx": 2}
+{"kind": "gpu_bind", "ts": "2026-12-02T16:30:01-08:00", "job_id": "458778_4", "node": "gpu10", "gpu_idx": 3}
+{"kind": "gpu_bind", "ts": "2026-12-02T16:30:01-08:00", "job_id": "475036_0", "node": "gpu01", "gpu_idx": 0}
+{"kind": "gpu_bind", "ts": "2026-12-02T16:30:01-08:00", "job_id": "475036_0", "node": "gpu01", "gpu_idx": 1}
+{"kind": "gpu_bind", "ts": "2026-12-02T16:30:01-08:00", "job_id": "475036_0", "node": "gpu01", "gpu_idx": 2}
+{"kind": "gpu_bind", "ts": "2026-12-02T16:30:01-08:00", "job_id": "475036_0", "node": "gpu01", "gpu_idx": 3}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474095", "job_id": "458778_3"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469889", "job_id": "469888_1"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469890", "job_id": "469888_2"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469891", "job_id": "469888_3"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469892", "job_id": "469888_4"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469893", "job_id": "469888_5"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469894", "job_id": "469888_6"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469895", "job_id": "469888_7"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469896", "job_id": "469888_8"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469897", "job_id": "469888_9"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469898", "job_id": "469888_10"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469899", "job_id": "469888_11"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469900", "job_id": "469888_12"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469901", "job_id": "469888_13"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469902", "job_id": "469888_14"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469903", "job_id": "469888_15"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469904", "job_id": "469888_16"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469905", "job_id": "469888_17"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469906", "job_id": "469888_18"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469907", "job_id": "469888_19"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469908", "job_id": "469888_20"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469909", "job_id": "469888_21"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469910", "job_id": "469888_22"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469911", "job_id": "469888_23"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469912", "job_id": "469888_24"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469888", "job_id": "469888_25"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469914", "job_id": "469913_1"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469915", "job_id": "469913_2"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469916", "job_id": "469913_3"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469917", "job_id": "469913_4"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469918", "job_id": "469913_5"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469919", "job_id": "469913_6"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469920", "job_id": "469913_7"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469921", "job_id": "469913_8"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469922", "job_id": "469913_9"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469923", "job_id": "469913_10"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469924", "job_id": "469913_11"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469925", "job_id": "469913_12"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469926", "job_id": "469913_13"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469927", "job_id": "469913_14"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469928", "job_id": "469913_15"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469929", "job_id": "469913_16"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469930", "job_id": "469913_17"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469931", "job_id": "469913_18"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469932", "job_id": "469913_19"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469933", "job_id": "469913_20"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469934", "job_id": "469913_21"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469935", "job_id": "469913_22"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469936", "job_id": "469913_23"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469937", "job_id": "469913_24"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469913", "job_id": "469913_25"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469976", "job_id": "469976_0"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "469978", "job_id": "469978_0"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474096", "job_id": "458778_4"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474337", "job_id": "474336_1"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474338", "job_id": "474336_2"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474339", "job_id": "474336_3"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474340", "job_id": "474336_4"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474341", "job_id": "474336_5"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474342", "job_id": "474336_6"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474343", "job_id": "474336_7"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474344", "job_id": "474336_8"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474345", "job_id": "474336_9"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474346", "job_id": "474336_10"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474347", "job_id": "474336_11"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474348", "job_id": "474336_12"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474349", "job_id": "474336_13"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474350", "job_id": "474336_14"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474351", "job_id": "474336_15"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474352", "job_id": "474336_16"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474353", "job_id": "474336_17"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474354", "job_id": "474336_18"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474355", "job_id": "474336_19"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474356", "job_id": "474336_20"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474357", "job_id": "474336_21"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474358", "job_id": "474336_22"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474359", "job_id": "474336_23"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474360", "job_id": "474336_24"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474336", "job_id": "474336_25"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474364", "job_id": "474363_1"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474365", "job_id": "474363_2"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474366", "job_id": "474363_3"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474367", "job_id": "474363_4"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474368", "job_id": "474363_5"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474369", "job_id": "474363_6"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474370", "job_id": "474363_7"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474371", "job_id": "474363_8"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474372", "job_id": "474363_9"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474373", "job_id": "474363_10"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474374", "job_id": "474363_11"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474375", "job_id": "474363_12"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474376", "job_id": "474363_13"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474377", "job_id": "474363_14"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474378", "job_id": "474363_15"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474379", "job_id": "474363_16"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474380", "job_id": "474363_17"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474381", "job_id": "474363_18"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474382", "job_id": "474363_19"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474383", "job_id": "474363_20"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474384", "job_id": "474363_21"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474385", "job_id": "474363_22"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474386", "job_id": "474363_23"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474387", "job_id": "474363_24"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474363", "job_id": "474363_25"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474397", "job_id": "474396_1"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474398", "job_id": "474396_2"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474399", "job_id": "474396_3"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474400", "job_id": "474396_4"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474401", "job_id": "474396_5"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474402", "job_id": "474396_6"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474403", "job_id": "474396_7"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474404", "job_id": "474396_8"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474405", "job_id": "474396_9"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474406", "job_id": "474396_10"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474407", "job_id": "474396_11"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474408", "job_id": "474396_12"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474409", "job_id": "474396_13"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474410", "job_id": "474396_14"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474411", "job_id": "474396_15"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474412", "job_id": "474396_16"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474413", "job_id": "474396_17"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474414", "job_id": "474396_18"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474415", "job_id": "474396_19"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474416", "job_id": "474396_20"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474417", "job_id": "474396_21"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474418", "job_id": "474396_22"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474419", "job_id": "474396_23"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474420", "job_id": "474396_24"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474396", "job_id": "474396_25"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474771", "job_id": "472358_685"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474779", "job_id": "472358_686"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474854", "job_id": "472358_700"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474861", "job_id": "472358_701"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474866", "job_id": "472358_702"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474876", "job_id": "472358_703"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474886", "job_id": "472358_704"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474884", "job_id": "449944_11611"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474885", "job_id": "449944_11612"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474897", "job_id": "472358_705"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474909", "job_id": "472358_706"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474901", "job_id": "449944_11626"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474902", "job_id": "449944_11627"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474904", "job_id": "449944_11628"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474905", "job_id": "449944_11629"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474906", "job_id": "449944_11630"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474907", "job_id": "449944_11631"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474908", "job_id": "449944_11632"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474911", "job_id": "449944_11633"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474919", "job_id": "472358_707"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474921", "job_id": "449944_11642"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474922", "job_id": "449944_11643"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474923", "job_id": "449944_11644"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474931", "job_id": "449944_11645"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474932", "job_id": "472358_715"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474933", "job_id": "449944_11646"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474949", "job_id": "472358_716"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474934", "job_id": "449944_11647"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474935", "job_id": "449944_11648"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474936", "job_id": "449944_11649"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474937", "job_id": "449944_11650"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474938", "job_id": "449944_11651"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474939", "job_id": "449944_11652"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474941", "job_id": "449944_11653"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474942", "job_id": "449944_11654"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474950", "job_id": "449944_11661"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474952", "job_id": "472358_717"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474951", "job_id": "449944_11662"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474954", "job_id": "449944_11663"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474953", "job_id": "472358_718"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474971", "job_id": "472358_719"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474956", "job_id": "449944_11664"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474957", "job_id": "449944_11665"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474958", "job_id": "449944_11666"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474959", "job_id": "449944_11667"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474960", "job_id": "449944_11668"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474961", "job_id": "449944_11669"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474962", "job_id": "449944_11670"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474963", "job_id": "449944_11671"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474964", "job_id": "449944_11672"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474965", "job_id": "449944_11673"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474966", "job_id": "449944_11674"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474967", "job_id": "449944_11675"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474976", "job_id": "472358_720"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474973", "job_id": "449944_11680"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474974", "job_id": "449944_11681"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474975", "job_id": "449944_11682"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474977", "job_id": "449944_11683"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474980", "job_id": "472358_721"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474978", "job_id": "449944_11684"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474979", "job_id": "449944_11685"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474981", "job_id": "449944_11686"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474989", "job_id": "472358_722"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474982", "job_id": "449944_11687"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474983", "job_id": "449944_11688"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474984", "job_id": "449944_11689"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474985", "job_id": "449944_11690"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474986", "job_id": "449944_11691"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474987", "job_id": "449944_11692"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474988", "job_id": "449944_11693"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474991", "job_id": "449944_11694"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474998", "job_id": "472358_723"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474992", "job_id": "449944_11695"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474993", "job_id": "449944_11696"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474997", "job_id": "449944_11699"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "474999", "job_id": "449944_11700"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475005", "job_id": "472358_724"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475000", "job_id": "449944_11701"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475001", "job_id": "449944_11702"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475002", "job_id": "449944_11703"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475003", "job_id": "449944_11704"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475004", "job_id": "449944_11705"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475006", "job_id": "449944_11706"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475019", "job_id": "472358_725"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475007", "job_id": "449944_11707"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475008", "job_id": "449944_11708"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475011", "job_id": "449944_11709"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475012", "job_id": "449944_11710"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475013", "job_id": "449944_11711"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475014", "job_id": "449944_11712"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475015", "job_id": "449944_11713"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475017", "job_id": "449944_11714"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475018", "job_id": "449944_11715"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475020", "job_id": "449944_11716"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475022", "job_id": "472358_726"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475021", "job_id": "449944_11717"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475023", "job_id": "449944_11718"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475041", "job_id": "472358_727"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475024", "job_id": "449944_11719"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475025", "job_id": "449944_11720"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475033", "job_id": "449944_11721"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475034", "job_id": "449944_11722"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475035", "job_id": "449944_11723"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475040", "job_id": "449944_11724"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475037", "job_id": "475036_0"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475042", "job_id": "449944_11725"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475046", "job_id": "472358_728"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475043", "job_id": "449944_11726"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475044", "job_id": "449944_11727"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475045", "job_id": "449944_11728"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475047", "job_id": "449944_11729"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475055", "job_id": "449944_11730"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475054", "job_id": "472358_735"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475069", "job_id": "472358_736"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475056", "job_id": "449944_11731"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475057", "job_id": "449944_11732"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475058", "job_id": "449944_11733"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475059", "job_id": "449944_11734"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475060", "job_id": "449944_11735"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475061", "job_id": "449944_11736"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475062", "job_id": "449944_11737"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475063", "job_id": "449944_11738"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475064", "job_id": "449944_11739"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475065", "job_id": "449944_11740"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475066", "job_id": "449944_11741"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475067", "job_id": "449944_11742"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475068", "job_id": "449944_11743"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475070", "job_id": "472358_737"}
+{"kind": "job_id_map", "ts": "2026-12-02T16:30:01-08:00", "raw_id": "475071", "job_id": "472358_738"}
+{"kind": "totals", "ts": "2026-12-02T16:30:01-08:00", "cpus_total": 2176, "gpus_total": 60}
+{"kind": "priority_config", "ts": "2026-12-02T16:30:01-08:00", "gpu_weighted": true}
