@@ -2,8 +2,8 @@
 
 Automated GPU/CPU/queue utilization tracker for `hopper.cluster`, updated every 30 minutes by cron. Usernames are anonymized to a stable per-account pseudonym; lab names are real.
 
-Last updated: 2026-12-06T22:30:16-08:00
-Samples: 5890 queue snapshots total (336 in the last 7 days), 5654 GPU snapshots total (336 in the last 7 days)
+Last updated: 2026-12-06T23:00:15-08:00
+Samples: 5891 queue snapshots total (336 in the last 7 days), 5655 GPU snapshots total (336 in the last 7 days)
 
 ## Resources
 
@@ -28,7 +28,7 @@ Based on 124 days of history so far, `hopper.cluster` has historically been most
 
 <table>
 <tr><th>Lab</th><th>User</th><th align='right'>GPU-hours (last 7d)</th><th align='right'>GPU-hours (all time)</th><th align='right'>GPU util (last 7d)</th><th align='right'>GPU util (all time)</th></tr>
-<tr style='background-color:#d8efef'><td>witter-lab</td><td>user-554c620c</td><td align='right'>3887.9</td><td align='right'>30232.6</td><td align='right'>100%</td><td align='right'>71%</td></tr>
+<tr style='background-color:#d8efef'><td>witter-lab</td><td>user-554c620c</td><td align='right'>3887.9</td><td align='right'>30248.6</td><td align='right'>100%</td><td align='right'>71%</td></tr>
 <tr style='background-color:#deebf4'><td>zhuang-lab</td><td>user-0db9ced0</td><td align='right'>2106.9</td><td align='right'>41343.6</td><td align='right'>77%</td><td align='right'>59%</td></tr>
 <tr style='background-color:#deebf4'><td>zhuang-lab</td><td>user-e67a8f7c</td><td align='right'>296.0</td><td align='right'>6500.5</td><td align='right'>0%</td><td align='right'>68%</td></tr>
 <tr style='background-color:#e3e1f1'><td>nerenberg-lab</td><td>user-b12dc074</td><td align='right'>10.5</td><td align='right'>21.0</td><td align='right'>56%</td><td align='right'>57%</td></tr>
@@ -69,7 +69,7 @@ Based on 124 days of history so far, `hopper.cluster` has historically been most
 
 ## Usage over time
 
-Charts below cover the trailing 7 days: **2026-11-29 22:30 to 2026-12-06 22:30** (PST).
+Charts below cover the trailing 7 days: **2026-11-29 23:00 to 2026-12-06 23:00** (PST).
 
 ![CPU allocation over time](assets/cpu_alloc.png)
 
@@ -91,7 +91,7 @@ GPU-hour estimates credit at most one 30-minute interval per sample; collector o
 
 ![CPU usage vs GPU usage, decayed](assets/cpu_gpu_usage.png)
 
-One point per user per snapshot (n=764), usage decayed on Slurm's ~7-day fairshare half-life.
+One point per user per snapshot (n=765), usage decayed on Slurm's ~7-day fairshare half-life.
 
 GPU usage is weighted into fairshare priority on this cluster (`TRESBillingWeights`/`PriorityWeightTRES` set).
 
@@ -99,6 +99,7 @@ GPU usage is weighted into fairshare priority on this cluster (`TRESBillingWeigh
 
 Dated snapshots of this dashboard, one per fully-elapsed calendar week:
 
+- [2026-11-30_2026-12-06](archive/2026-11-30_2026-12-06/README.md)
 - [2026-11-23_2026-11-29](archive/2026-11-23_2026-11-29/README.md)
 - [2026-11-16_2026-11-22](archive/2026-11-16_2026-11-22/README.md)
 - [2026-11-09_2026-11-15](archive/2026-11-09_2026-11-15/README.md)
