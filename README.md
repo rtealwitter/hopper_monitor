@@ -2,8 +2,8 @@
 
 Automated GPU/CPU/queue utilization tracker for `hopper.cluster`, updated every 30 minutes by cron. Usernames are anonymized to a stable per-account pseudonym; lab names are real.
 
-Last updated: 2026-12-07T23:30:25-08:00
-Samples: 5940 queue snapshots total (336 in the last 7 days), 5704 GPU snapshots total (336 in the last 7 days)
+Last updated: 2026-12-08T00:00:24-08:00
+Samples: 5941 queue snapshots total (336 in the last 7 days), 5705 GPU snapshots total (336 in the last 7 days)
 
 ## Resources
 
@@ -16,21 +16,21 @@ Samples: 5940 queue snapshots total (336 in the last 7 days), 5704 GPU snapshots
 
 ## Headline
 
-- **65.7%** (last 7 days) vs **54.0%** (all time) of the cluster's 60 GPUs allocated, averaged across samples
+- **65.8%** (last 7 days) vs **54.0%** (all time) of the cluster's 60 GPUs allocated, averaged across samples
 - **86.1%** (last 7 days) vs **65.1%** (all time) average observed `nvidia-smi` utilization *when* a GPU is allocated to a job
 - **95.0%** (last 7 days) vs **84.6%** (all time) average cgroup CPU utilization *when* a CPU is allocated to a job
 
 ## Most open times
 
-Based on 125 days of history so far, `hopper.cluster` has historically been most open on **Sundays** (49.0% of GPUs allocated on average) and around **08:00-09:00** (51.0% of GPUs allocated on average). Recomputed from all-time data on every cron tick, so it sharpens as more history accumulates.
+Based on 126 days of history so far, `hopper.cluster` has historically been most open on **Sundays** (49.0% of GPUs allocated on average) and around **08:00-09:00** (51.0% of GPUs allocated on average). Recomputed from all-time data on every cron tick, so it sharpens as more history accumulates.
 
 ## Per lab / per user
 
 <table>
 <tr><th>Lab</th><th>User</th><th align='right'>GPU-hours (last 7d)</th><th align='right'>GPU-hours (all time)</th><th align='right'>GPU util (last 7d)</th><th align='right'>GPU util (all time)</th></tr>
-<tr style='background-color:#d8efef'><td>witter-lab</td><td>user-554c620c</td><td align='right'>3669.9</td><td align='right'>30794.6</td><td align='right'>100%</td><td align='right'>72%</td></tr>
+<tr style='background-color:#d8efef'><td>witter-lab</td><td>user-554c620c</td><td align='right'>3663.9</td><td align='right'>30804.6</td><td align='right'>100%</td><td align='right'>72%</td></tr>
 <tr style='background-color:#deebf4'><td>zhuang-lab</td><td>user-0db9ced0</td><td align='right'>2223.9</td><td align='right'>41460.6</td><td align='right'>76%</td><td align='right'>59%</td></tr>
-<tr style='background-color:#e3e1f1'><td>nerenberg-lab</td><td>user-7eb22d7c</td><td align='right'>416.0</td><td align='right'>15123.6</td><td align='right'>86%</td><td align='right'>81%</td></tr>
+<tr style='background-color:#e3e1f1'><td>nerenberg-lab</td><td>user-7eb22d7c</td><td align='right'>432.0</td><td align='right'>15139.6</td><td align='right'>86%</td><td align='right'>81%</td></tr>
 <tr style='background-color:#deebf4'><td>zhuang-lab</td><td>user-e67a8f7c</td><td align='right'>288.0</td><td align='right'>6500.5</td><td align='right'>0%</td><td align='right'>68%</td></tr>
 <tr style='background-color:#e3e1f1'><td>nerenberg-lab</td><td>user-b12dc074</td><td align='right'>16.0</td><td align='right'>26.5</td><td align='right'>55%</td><td align='right'>57%</td></tr>
 <tr style='background-color:#e3e1f1'><td>nerenberg-lab</td><td>user-fedb5feb</td><td align='right'>5.5</td><td align='right'>308.5</td><td align='right'>29%</td><td align='right'>44%</td></tr>
@@ -69,7 +69,7 @@ Based on 125 days of history so far, `hopper.cluster` has historically been most
 
 ## Usage over time
 
-Charts below cover the trailing 7 days: **2026-11-30 23:30 to 2026-12-07 23:30** (PST).
+Charts below cover the trailing 7 days: **2026-12-01 00:00 to 2026-12-08 00:00** (PST).
 
 ![CPU allocation over time](assets/cpu_alloc.png)
 
@@ -91,7 +91,7 @@ GPU-hour estimates credit at most one 30-minute interval per sample; collector o
 
 ![CPU usage vs GPU usage, decayed](assets/cpu_gpu_usage.png)
 
-One point per user per snapshot (n=863), usage decayed on Slurm's ~7-day fairshare half-life.
+One point per user per snapshot (n=866), usage decayed on Slurm's ~7-day fairshare half-life.
 
 GPU usage is weighted into fairshare priority on this cluster (`TRESBillingWeights`/`PriorityWeightTRES` set).
 
