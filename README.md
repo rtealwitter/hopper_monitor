@@ -2,8 +2,8 @@
 
 Automated GPU/CPU/queue utilization tracker for `hopper.cluster`, updated every 30 minutes by cron. Usernames are anonymized to a stable per-account pseudonym; lab names are real.
 
-Last updated: 2026-12-08T19:30:15-08:00
-Samples: 5980 queue snapshots total (336 in the last 7 days), 5744 GPU snapshots total (336 in the last 7 days)
+Last updated: 2026-12-08T20:00:15-08:00
+Samples: 5981 queue snapshots total (336 in the last 7 days), 5745 GPU snapshots total (336 in the last 7 days)
 
 ## Resources
 
@@ -28,13 +28,13 @@ Based on 126 days of history so far, `hopper.cluster` has historically been most
 
 <table>
 <tr><th>Lab</th><th>User</th><th align='right'>GPU-hours (last 7d)</th><th align='right'>GPU-hours (all time)</th><th align='right'>GPU util (last 7d)</th><th align='right'>GPU util (all time)</th></tr>
-<tr style='background-color:#d8efef'><td>witter-lab</td><td>user-554c620c</td><td align='right'>3451.9</td><td align='right'>31206.6</td><td align='right'>100%</td><td align='right'>72%</td></tr>
+<tr style='background-color:#d8efef'><td>witter-lab</td><td>user-554c620c</td><td align='right'>3451.9</td><td align='right'>31222.6</td><td align='right'>100%</td><td align='right'>72%</td></tr>
 <tr style='background-color:#deebf4'><td>zhuang-lab</td><td>user-0db9ced0</td><td align='right'>2223.9</td><td align='right'>41460.6</td><td align='right'>76%</td><td align='right'>59%</td></tr>
 <tr style='background-color:#e3e1f1'><td>nerenberg-lab</td><td>user-7eb22d7c</td><td align='right'>1008.0</td><td align='right'>15715.6</td><td align='right'>86%</td><td align='right'>81%</td></tr>
 <tr style='background-color:#deebf4'><td>zhuang-lab</td><td>user-e67a8f7c</td><td align='right'>288.0</td><td align='right'>6500.5</td><td align='right'>0%</td><td align='right'>68%</td></tr>
 <tr style='background-color:#e3e1f1'><td>nerenberg-lab</td><td>user-b12dc074</td><td align='right'>16.0</td><td align='right'>26.5</td><td align='right'>55%</td><td align='right'>57%</td></tr>
 <tr style='background-color:#e3e1f1'><td>nerenberg-lab</td><td>user-fedb5feb</td><td align='right'>5.5</td><td align='right'>308.5</td><td align='right'>29%</td><td align='right'>44%</td></tr>
-<tr style='background-color:#deebf4'><td>zhuang-lab</td><td>user-750df826</td><td align='right'>2.0</td><td align='right'>10.0</td><td align='right'>50%</td><td align='right'>42%</td></tr>
+<tr style='background-color:#deebf4'><td>zhuang-lab</td><td>user-750df826</td><td align='right'>1.5</td><td align='right'>10.0</td><td align='right'>50%</td><td align='right'>42%</td></tr>
 <tr style='background-color:#d8efef'><td>witter-lab</td><td>user-d58f5a15</td><td align='right'>0.0</td><td align='right'>964.0</td><td align='right'>—</td><td align='right'>13%</td></tr>
 <tr style='background-color:#deebf4'><td>zhuang-lab</td><td>user-ac8c851f</td><td align='right'>0.0</td><td align='right'>424.0</td><td align='right'>—</td><td align='right'>72%</td></tr>
 <tr style='background-color:#e3e1f1'><td>nerenberg-lab</td><td>user-6bb5f332</td><td align='right'>0.0</td><td align='right'>200.0</td><td align='right'>—</td><td align='right'>70%</td></tr>
@@ -69,7 +69,7 @@ Based on 126 days of history so far, `hopper.cluster` has historically been most
 
 ## Usage over time
 
-Charts below cover the trailing 7 days: **2026-12-01 19:30 to 2026-12-08 19:30** (PST).
+Charts below cover the trailing 7 days: **2026-12-01 20:00 to 2026-12-08 20:00** (PST).
 
 ![CPU allocation over time](assets/cpu_alloc.png)
 
@@ -77,7 +77,7 @@ Charts below cover the trailing 7 days: **2026-12-01 19:30 to 2026-12-08 19:30**
 
 Each named lab has its own color. Solid = utilized by lab, hatched = allocated but idle or unmeasured, gray = usage not traceable to a lab, dashed line = cluster capacity. Zero-usage legend entries are omitted.
 
-Attribution combines `nvidia-smi`'s process listing with Slurm's GPU-to-job binding record; the latter caught **886** readings the former missed.
+Attribution combines `nvidia-smi`'s process listing with Slurm's GPU-to-job binding record; the latter caught **885** readings the former missed.
 Allocation counts include all nodes of each job, including corrected historical totals. Before October 2, 2026, utilization sampling could skip nodes in compressed hostlists; those missing readings cannot be reconstructed and do not establish that the GPUs were idle.
 GPU-hour estimates credit at most one 30-minute interval per sample; collector outages are not extrapolated. CPU utilization is weighted by the allocated cores of jobs with observed counters.
 
