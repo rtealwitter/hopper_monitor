@@ -2,8 +2,8 @@
 
 Automated GPU/CPU/queue utilization tracker for `hopper.cluster`, updated every 30 minutes by cron. Usernames are anonymized to a stable per-account pseudonym; lab names are real.
 
-Last updated: 2026-12-13T06:30:32-08:00
-Samples: 6194 queue snapshots total (336 in the last 7 days), 5958 GPU snapshots total (336 in the last 7 days)
+Last updated: 2026-12-13T07:00:24-08:00
+Samples: 6195 queue snapshots total (336 in the last 7 days), 5959 GPU snapshots total (336 in the last 7 days)
 
 ## Resources
 
@@ -16,7 +16,7 @@ Samples: 6194 queue snapshots total (336 in the last 7 days), 5958 GPU snapshots
 
 ## Headline
 
-- **78.0%** (last 7 days) vs **55.2%** (all time) of the cluster's 60 GPUs allocated, averaged across samples
+- **78.1%** (last 7 days) vs **55.2%** (all time) of the cluster's 60 GPUs allocated, averaged across samples
 - **85.7%** (last 7 days) vs **66.3%** (all time) average observed `nvidia-smi` utilization *when* a GPU is allocated to a job
 - **89.7%** (last 7 days) vs **84.8%** (all time) average cgroup CPU utilization *when* a CPU is allocated to a job
 
@@ -28,9 +28,9 @@ Based on 131 days of history so far, `hopper.cluster` has historically been most
 
 <table>
 <tr><th>Lab</th><th>User</th><th align='right'>GPU-hours (last 7d)</th><th align='right'>GPU-hours (all time)</th><th align='right'>GPU util (last 7d)</th><th align='right'>GPU util (all time)</th></tr>
-<tr style='background-color:#d8efef'><td>witter-lab</td><td>user-554c620c</td><td align='right'>2478.4</td><td align='right'>32207.1</td><td align='right'>100%</td><td align='right'>73%</td></tr>
-<tr style='background-color:#deebf4'><td>zhuang-lab</td><td>user-e67a8f7c</td><td align='right'>2471.9</td><td align='right'>8972.5</td><td align='right'>75%</td><td align='right'>70%</td></tr>
-<tr style='background-color:#deebf4'><td>zhuang-lab</td><td>user-0db9ced0</td><td align='right'>1873.0</td><td align='right'>43213.1</td><td align='right'>81%</td><td align='right'>60%</td></tr>
+<tr style='background-color:#deebf4'><td>zhuang-lab</td><td>user-e67a8f7c</td><td align='right'>2475.9</td><td align='right'>8976.5</td><td align='right'>75%</td><td align='right'>70%</td></tr>
+<tr style='background-color:#d8efef'><td>witter-lab</td><td>user-554c620c</td><td align='right'>2472.4</td><td align='right'>32213.1</td><td align='right'>100%</td><td align='right'>73%</td></tr>
+<tr style='background-color:#deebf4'><td>zhuang-lab</td><td>user-0db9ced0</td><td align='right'>1884.5</td><td align='right'>43228.1</td><td align='right'>82%</td><td align='right'>60%</td></tr>
 <tr style='background-color:#e3e1f1'><td>nerenberg-lab</td><td>user-7eb22d7c</td><td align='right'>1008.0</td><td align='right'>15715.6</td><td align='right'>86%</td><td align='right'>81%</td></tr>
 <tr style='background-color:#e3e1f1'><td>nerenberg-lab</td><td>user-fedb5feb</td><td align='right'>14.0</td><td align='right'>322.5</td><td align='right'>85%</td><td align='right'>45%</td></tr>
 <tr style='background-color:#e3e1f1'><td>nerenberg-lab</td><td>user-b12dc074</td><td align='right'>11.0</td><td align='right'>26.5</td><td align='right'>49%</td><td align='right'>57%</td></tr>
@@ -69,7 +69,7 @@ Based on 131 days of history so far, `hopper.cluster` has historically been most
 
 ## Usage over time
 
-Charts below cover the trailing 7 days: **2026-12-06 06:30 to 2026-12-13 06:30** (PST).
+Charts below cover the trailing 7 days: **2026-12-06 07:00 to 2026-12-13 07:00** (PST).
 
 ![CPU allocation over time](assets/cpu_alloc.png)
 
@@ -91,7 +91,7 @@ GPU-hour estimates credit at most one 30-minute interval per sample; collector o
 
 ![CPU usage vs GPU usage, decayed](assets/cpu_gpu_usage.png)
 
-One point per user per snapshot (n=995), usage decayed on Slurm's ~7-day fairshare half-life.
+One point per user per snapshot (n=960), usage decayed on Slurm's ~7-day fairshare half-life.
 
 GPU usage is weighted into fairshare priority on this cluster (`TRESBillingWeights`/`PriorityWeightTRES` set).
 
@@ -120,5 +120,5 @@ Dated snapshots of this dashboard, one per fully-elapsed calendar week:
 
 ## Recommendations
 
-1. **Escalate on sustained low utilization** (see table and scatter above). Current top candidate (most measured idle GPU-hours over the last 7d): `user-e67a8f7c` in `zhuang-lab` - 612 idle of 2471.9 GPU-hours observed (75% utilization). Needs a utilization threshold (e.g. <20% mean over 50+ GPU-hours) and a grace period, then either a soft nudge (Slack/email) or a hard QOS penalty (`sacctmgr modify qos ... set Priority-=<n>`). Neither exists yet - this is read-only signal, not enforced policy.
+1. **Escalate on sustained low utilization** (see table and scatter above). Current top candidate (most measured idle GPU-hours over the last 7d): `user-e67a8f7c` in `zhuang-lab` - 615 idle of 2475.9 GPU-hours observed (75% utilization). Needs a utilization threshold (e.g. <20% mean over 50+ GPU-hours) and a grace period, then either a soft nudge (Slack/email) or a hard QOS penalty (`sacctmgr modify qos ... set Priority-=<n>`). Neither exists yet - this is read-only signal, not enforced policy.
 
