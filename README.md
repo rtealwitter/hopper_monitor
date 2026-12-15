@@ -2,8 +2,8 @@
 
 Automated GPU/CPU/queue utilization tracker for `hopper.cluster`, updated every 30 minutes by cron. Usernames are anonymized to a stable per-account pseudonym; lab names are real.
 
-Last updated: 2026-12-14T20:30:06-08:00
-Samples: 6270 queue snapshots total (336 in the last 7 days), 6034 GPU snapshots total (336 in the last 7 days)
+Last updated: 2026-12-14T21:00:08-08:00
+Samples: 6271 queue snapshots total (336 in the last 7 days), 6035 GPU snapshots total (336 in the last 7 days)
 
 ## Resources
 
@@ -16,9 +16,9 @@ Samples: 6270 queue snapshots total (336 in the last 7 days), 6034 GPU snapshots
 
 ## Headline
 
-- **76.2%** (last 7 days) vs **55.2%** (all time) of the cluster's 60 GPUs allocated, averaged across samples
-- **81.4%** (last 7 days) vs **66.3%** (all time) average observed `nvidia-smi` utilization *when* a GPU is allocated to a job
-- **92.8%** (last 7 days) vs **84.8%** (all time) average cgroup CPU utilization *when* a CPU is allocated to a job
+- **76.0%** (last 7 days) vs **55.2%** (all time) of the cluster's 60 GPUs allocated, averaged across samples
+- **81.3%** (last 7 days) vs **66.3%** (all time) average observed `nvidia-smi` utilization *when* a GPU is allocated to a job
+- **92.9%** (last 7 days) vs **84.8%** (all time) average cgroup CPU utilization *when* a CPU is allocated to a job
 
 ## Most open times
 
@@ -28,10 +28,10 @@ Based on 132 days of history so far, `hopper.cluster` has historically been most
 
 <table>
 <tr><th>Lab</th><th>User</th><th align='right'>GPU-hours (last 7d)</th><th align='right'>GPU-hours (all time)</th><th align='right'>GPU util (last 7d)</th><th align='right'>GPU util (all time)</th></tr>
-<tr style='background-color:#deebf4'><td>zhuang-lab</td><td>user-e67a8f7c</td><td align='right'>2775.9</td><td align='right'>9276.5</td><td align='right'>71%</td><td align='right'>69%</td></tr>
-<tr style='background-color:#deebf4'><td>zhuang-lab</td><td>user-0db9ced0</td><td align='right'>2558.5</td><td align='right'>44019.1</td><td align='right'>80%</td><td align='right'>60%</td></tr>
-<tr style='background-color:#d8efef'><td>witter-lab</td><td>user-554c620c</td><td align='right'>1640.5</td><td align='right'>32375.1</td><td align='right'>99%</td><td align='right'>73%</td></tr>
-<tr style='background-color:#e3e1f1'><td>nerenberg-lab</td><td>user-7eb22d7c</td><td align='right'>688.0</td><td align='right'>15715.6</td><td align='right'>86%</td><td align='right'>81%</td></tr>
+<tr style='background-color:#deebf4'><td>zhuang-lab</td><td>user-e67a8f7c</td><td align='right'>2779.9</td><td align='right'>9280.5</td><td align='right'>71%</td><td align='right'>69%</td></tr>
+<tr style='background-color:#deebf4'><td>zhuang-lab</td><td>user-0db9ced0</td><td align='right'>2559.0</td><td align='right'>44019.6</td><td align='right'>80%</td><td align='right'>60%</td></tr>
+<tr style='background-color:#d8efef'><td>witter-lab</td><td>user-554c620c</td><td align='right'>1630.5</td><td align='right'>32375.1</td><td align='right'>99%</td><td align='right'>73%</td></tr>
+<tr style='background-color:#e3e1f1'><td>nerenberg-lab</td><td>user-7eb22d7c</td><td align='right'>672.0</td><td align='right'>15715.6</td><td align='right'>86%</td><td align='right'>81%</td></tr>
 <tr style='background-color:#e3e1f1'><td>nerenberg-lab</td><td>user-fedb5feb</td><td align='right'>14.0</td><td align='right'>322.5</td><td align='right'>85%</td><td align='right'>45%</td></tr>
 <tr style='background-color:#deebf4'><td>zhuang-lab</td><td>user-7d156b54</td><td align='right'>6.0</td><td align='right'>136.0</td><td align='right'>68%</td><td align='right'>28%</td></tr>
 <tr style='background-color:#f3e0e6'><td>orrison-lab</td><td>user-c110ff4b</td><td align='right'>1.0</td><td align='right'>1.0</td><td align='right'>81%</td><td align='right'>81%</td></tr>
@@ -69,7 +69,7 @@ Based on 132 days of history so far, `hopper.cluster` has historically been most
 
 ## Usage over time
 
-Charts below cover the trailing 7 days: **2026-12-07 20:30 to 2026-12-14 20:30** (PST).
+Charts below cover the trailing 7 days: **2026-12-07 21:00 to 2026-12-14 21:00** (PST).
 
 ![CPU allocation over time](assets/cpu_alloc.png)
 
@@ -77,7 +77,7 @@ Charts below cover the trailing 7 days: **2026-12-07 20:30 to 2026-12-14 20:30**
 
 Each named lab has its own color. Solid = utilized by lab, hatched = allocated but idle or unmeasured, gray = usage not traceable to a lab, dashed line = cluster capacity. Zero-usage legend entries are omitted.
 
-Attribution combines `nvidia-smi`'s process listing with Slurm's GPU-to-job binding record; the latter caught **1596** readings the former missed.
+Attribution combines `nvidia-smi`'s process listing with Slurm's GPU-to-job binding record; the latter caught **1602** readings the former missed.
 Allocation counts include all nodes of each job, including corrected historical totals. Before October 2, 2026, utilization sampling could skip nodes in compressed hostlists; those missing readings cannot be reconstructed and do not establish that the GPUs were idle.
 GPU-hour estimates credit at most one 30-minute interval per sample; collector outages are not extrapolated. CPU utilization is weighted by the allocated cores of jobs with observed counters.
 
@@ -91,7 +91,7 @@ GPU-hour estimates credit at most one 30-minute interval per sample; collector o
 
 ![CPU usage vs GPU usage, decayed](assets/cpu_gpu_usage.png)
 
-One point per user per snapshot (n=890), usage decayed on Slurm's ~7-day fairshare half-life.
+One point per user per snapshot (n=891), usage decayed on Slurm's ~7-day fairshare half-life.
 
 GPU usage is weighted into fairshare priority on this cluster (`TRESBillingWeights`/`PriorityWeightTRES` set).
 
@@ -121,5 +121,5 @@ Dated snapshots of this dashboard, one per fully-elapsed calendar week:
 
 ## Recommendations
 
-1. **Escalate on sustained low utilization** (see table and scatter above). Current top candidate (most measured idle GPU-hours over the last 7d): `user-e67a8f7c` in `zhuang-lab` - 809 idle of 2775.9 GPU-hours observed (71% utilization). Needs a utilization threshold (e.g. <20% mean over 50+ GPU-hours) and a grace period, then either a soft nudge (Slack/email) or a hard QOS penalty (`sacctmgr modify qos ... set Priority-=<n>`). Neither exists yet - this is read-only signal, not enforced policy.
+1. **Escalate on sustained low utilization** (see table and scatter above). Current top candidate (most measured idle GPU-hours over the last 7d): `user-e67a8f7c` in `zhuang-lab` - 813 idle of 2779.9 GPU-hours observed (71% utilization). Needs a utilization threshold (e.g. <20% mean over 50+ GPU-hours) and a grace period, then either a soft nudge (Slack/email) or a hard QOS penalty (`sacctmgr modify qos ... set Priority-=<n>`). Neither exists yet - this is read-only signal, not enforced policy.
 
