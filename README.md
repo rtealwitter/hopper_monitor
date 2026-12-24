@@ -2,8 +2,8 @@
 
 Automated GPU/CPU/queue utilization tracker for `hopper.cluster`, updated every 30 minutes by cron. Usernames are anonymized to a stable per-account pseudonym; lab names are real.
 
-Last updated: 2026-12-24T08:00:05-08:00
-Samples: 6725 queue snapshots total (336 in the last 7 days), 6464 GPU snapshots total (328 in the last 7 days)
+Last updated: 2026-12-24T08:30:04-08:00
+Samples: 6726 queue snapshots total (336 in the last 7 days), 6465 GPU snapshots total (329 in the last 7 days)
 
 ## Resources
 
@@ -22,7 +22,7 @@ Samples: 6725 queue snapshots total (336 in the last 7 days), 6464 GPU snapshots
 
 ## Most open times
 
-Based on 142 days of history so far, `hopper.cluster` has historically been most open on **Sundays** (48.1% of GPUs allocated on average) and around **07:00-08:00** (49.0% of GPUs allocated on average). Recomputed from all-time data on every cron tick, so it sharpens as more history accumulates.
+Based on 142 days of history so far, `hopper.cluster` has historically been most open on **Sundays** (48.1% of GPUs allocated on average) and around **08:00-09:00** (49.0% of GPUs allocated on average). Recomputed from all-time data on every cron tick, so it sharpens as more history accumulates.
 
 ## Per lab / per user
 
@@ -71,7 +71,7 @@ Based on 142 days of history so far, `hopper.cluster` has historically been most
 
 ## Usage over time
 
-Charts below cover the trailing 7 days: **2026-12-17 08:00 to 2026-12-24 08:00** (PST).
+Charts below cover the trailing 7 days: **2026-12-17 08:30 to 2026-12-24 08:30** (PST).
 
 ![CPU allocation over time](assets/cpu_alloc.png)
 
@@ -93,7 +93,7 @@ GPU-hour estimates credit at most one 30-minute interval per sample; collector o
 
 ![CPU usage vs GPU usage, decayed](assets/cpu_gpu_usage.png)
 
-One point per user per snapshot (n=338), usage decayed on Slurm's ~7-day fairshare half-life.
+One point per user per snapshot (n=339), usage decayed on Slurm's ~7-day fairshare half-life.
 
 GPU usage is weighted into fairshare priority on this cluster (`TRESBillingWeights`/`PriorityWeightTRES` set).
 
