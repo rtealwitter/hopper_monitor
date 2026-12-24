@@ -2,8 +2,8 @@
 
 Automated GPU/CPU/queue utilization tracker for `hopper.cluster`, updated every 30 minutes by cron. Usernames are anonymized to a stable per-account pseudonym; lab names are real.
 
-Last updated: 2026-12-24T12:00:11-08:00
-Samples: 6733 queue snapshots total (336 in the last 7 days), 6472 GPU snapshots total (335 in the last 7 days)
+Last updated: 2026-12-24T12:30:16-08:00
+Samples: 6734 queue snapshots total (336 in the last 7 days), 6473 GPU snapshots total (335 in the last 7 days)
 
 ## Resources
 
@@ -16,8 +16,8 @@ Samples: 6733 queue snapshots total (336 in the last 7 days), 6472 GPU snapshots
 
 ## Headline
 
-- **0.4%** (last 7 days) vs **52.0%** (all time) of the cluster's 60 GPUs allocated, averaged across samples
-- **77.4%** (last 7 days) vs **66.6%** (all time) average observed `nvidia-smi` utilization *when* a GPU is allocated to a job
+- **0.4%** (last 7 days) vs **51.9%** (all time) of the cluster's 60 GPUs allocated, averaged across samples
+- **75.4%** (last 7 days) vs **66.6%** (all time) average observed `nvidia-smi` utilization *when* a GPU is allocated to a job
 - **39.7%** (last 7 days) vs **82.7%** (all time) average cgroup CPU utilization *when* a CPU is allocated to a job
 
 ## Most open times
@@ -28,7 +28,7 @@ Based on 142 days of history so far, `hopper.cluster` has historically been most
 
 <table>
 <tr><th>Lab</th><th>User</th><th align='right'>GPU-hours (last 7d)</th><th align='right'>GPU-hours (all time)</th><th align='right'>GPU util (last 7d)</th><th align='right'>GPU util (all time)</th></tr>
-<tr style='background-color:#d8efef'><td>witter-lab</td><td>user-554c620c</td><td align='right'>28.0</td><td align='right'>33413.1</td><td align='right'>100%</td><td align='right'>74%</td></tr>
+<tr style='background-color:#d8efef'><td>witter-lab</td><td>user-554c620c</td><td align='right'>24.0</td><td align='right'>33413.1</td><td align='right'>100%</td><td align='right'>74%</td></tr>
 <tr style='background-color:#deebf4'><td>zhuang-lab</td><td>user-7d156b54</td><td align='right'>6.0</td><td align='right'>145.0</td><td align='right'>35%</td><td align='right'>29%</td></tr>
 <tr style='background-color:#deebf4'><td>zhuang-lab</td><td>user-ac8c851f</td><td align='right'>4.5</td><td align='right'>428.5</td><td align='right'>89%</td><td align='right'>72%</td></tr>
 <tr style='background-color:#ede0f3'><td>dodds-lab</td><td>user-95096f35</td><td align='right'>4.0</td><td align='right'>4.0</td><td align='right'>34%</td><td align='right'>34%</td></tr>
@@ -71,7 +71,7 @@ Based on 142 days of history so far, `hopper.cluster` has historically been most
 
 ## Usage over time
 
-Charts below cover the trailing 7 days: **2026-12-17 12:00 to 2026-12-24 12:00** (PST).
+Charts below cover the trailing 7 days: **2026-12-17 12:30 to 2026-12-24 12:30** (PST).
 
 ![CPU allocation over time](assets/cpu_alloc.png)
 
