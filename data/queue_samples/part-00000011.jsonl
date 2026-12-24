@@ -82368,3 +82368,22 @@
 {"kind": "job_id_map", "ts": "2026-12-23T20:30:01-08:00", "raw_id": "500510", "job_id": "500510"}
 {"kind": "totals", "ts": "2026-12-23T20:30:01-08:00", "cpus_total": 2176, "gpus_total": 60}
 {"kind": "priority_config", "ts": "2026-12-23T20:30:01-08:00", "gpu_weighted": true}
+{"ts": "2026-12-23T21:00:01-08:00", "job_id": "500514", "user": "user-554c620c", "lab": "witter-lab", "state": "PENDING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": null, "wait_seconds": 630, "reason": "BeginTime", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-23T21:00:01-08:00", "job_id": "500443", "user": "user-2087d373", "lab": "batta-lab", "state": "PENDING", "cpus": 128, "gpus": 0, "gpus_scope": "job", "node": null, "wait_seconds": 24180, "reason": "Resources", "priority": 1355, "age": 277, "fairshare": 20, "jobsize": 59}
+{"ts": "2026-12-23T21:00:01-08:00", "job_id": "500305", "user": "user-2087d373", "lab": "batta-lab", "state": "RUNNING", "cpus": 128, "gpus": 0, "gpus_scope": "job", "node": "gpu14", "wait_seconds": 0, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-23T21:00:01-08:00", "job_id": "500303", "user": "user-2087d373", "lab": "batta-lab", "state": "RUNNING", "cpus": 128, "gpus": 0, "gpus_scope": "job", "node": "himem02", "wait_seconds": 0, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-23T21:00:01-08:00", "job_id": "369838", "user": "user-554c620c", "lab": "witter-lab", "state": "PENDING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": null, "wait_seconds": 6503356, "reason": "Dependency", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-23T21:00:01-08:00", "job_id": "369837", "user": "user-554c620c", "lab": "witter-lab", "state": "PENDING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": null, "wait_seconds": 6503356, "reason": "Dependency", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-23T21:00:01-08:00", "job_id": "369816", "user": "user-554c620c", "lab": "witter-lab", "state": "PENDING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": null, "wait_seconds": 6503356, "reason": "DependencyNeverSatisfied", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-23T21:00:01-08:00", "job_id": "500516", "user": "user-4de906e9", "lab": "narla-lab", "state": "RUNNING", "cpus": 128, "gpus": 0, "gpus_scope": "job", "node": "gpu09", "wait_seconds": 2, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-23T21:00:01-08:00", "job_id": "500517", "user": "user-4de906e9", "lab": "narla-lab", "state": "RUNNING", "cpus": 128, "gpus": 0, "gpus_scope": "job", "node": "gpu10", "wait_seconds": 1, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-23T21:00:01-08:00", "job_id": "500515", "user": "user-4de906e9", "lab": "narla-lab", "state": "RUNNING", "cpus": 128, "gpus": 0, "gpus_scope": "job", "node": "himem01", "wait_seconds": 0, "reason": "None", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-23T21:00:01-08:00", "job_id": "472358_[5839-11699%100]", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "PENDING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": null, "wait_seconds": 1900208, "reason": "JobHeldUser", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"ts": "2026-12-23T21:00:01-08:00", "job_id": "439300_[977-6409%100]", "user": "user-0db9ced0", "lab": "zhuang-lab", "state": "PENDING", "cpus": 1, "gpus": 0, "gpus_scope": "job", "node": null, "wait_seconds": 2686013, "reason": "JobHeldUser", "priority": null, "age": null, "fairshare": null, "jobsize": null}
+{"kind": "job_id_map", "ts": "2026-12-23T21:00:01-08:00", "raw_id": "500303", "job_id": "500303"}
+{"kind": "job_id_map", "ts": "2026-12-23T21:00:01-08:00", "raw_id": "500305", "job_id": "500305"}
+{"kind": "job_id_map", "ts": "2026-12-23T21:00:01-08:00", "raw_id": "500515", "job_id": "500515"}
+{"kind": "job_id_map", "ts": "2026-12-23T21:00:01-08:00", "raw_id": "500516", "job_id": "500516"}
+{"kind": "job_id_map", "ts": "2026-12-23T21:00:01-08:00", "raw_id": "500517", "job_id": "500517"}
+{"kind": "totals", "ts": "2026-12-23T21:00:01-08:00", "cpus_total": 2176, "gpus_total": 60}
+{"kind": "priority_config", "ts": "2026-12-23T21:00:01-08:00", "gpu_weighted": true}
