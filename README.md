@@ -2,8 +2,8 @@
 
 Automated GPU/CPU/queue utilization tracker for `hopper.cluster`, updated every 30 minutes by cron. Usernames are anonymized to a stable per-account pseudonym; lab names are real.
 
-Last updated: 2026-12-23T23:30:07-08:00
-Samples: 6708 queue snapshots total (336 in the last 7 days), 6447 GPU snapshots total (311 in the last 7 days)
+Last updated: 2026-12-24T00:00:06-08:00
+Samples: 6709 queue snapshots total (336 in the last 7 days), 6448 GPU snapshots total (312 in the last 7 days)
 
 ## Resources
 
@@ -18,11 +18,11 @@ Samples: 6708 queue snapshots total (336 in the last 7 days), 6447 GPU snapshots
 
 - **0.5%** (last 7 days) vs **52.1%** (all time) of the cluster's 60 GPUs allocated, averaged across samples
 - **79.0%** (last 7 days) vs **66.6%** (all time) average observed `nvidia-smi` utilization *when* a GPU is allocated to a job
-- **40.0%** (last 7 days) vs **82.9%** (all time) average cgroup CPU utilization *when* a CPU is allocated to a job
+- **39.9%** (last 7 days) vs **82.8%** (all time) average cgroup CPU utilization *when* a CPU is allocated to a job
 
 ## Most open times
 
-Based on 141 days of history so far, `hopper.cluster` has historically been most open on **Sundays** (48.1% of GPUs allocated on average) and around **08:00-09:00** (49.4% of GPUs allocated on average). Recomputed from all-time data on every cron tick, so it sharpens as more history accumulates.
+Based on 142 days of history so far, `hopper.cluster` has historically been most open on **Sundays** (48.1% of GPUs allocated on average) and around **08:00-09:00** (49.4% of GPUs allocated on average). Recomputed from all-time data on every cron tick, so it sharpens as more history accumulates.
 
 ## Per lab / per user
 
@@ -71,7 +71,7 @@ Based on 141 days of history so far, `hopper.cluster` has historically been most
 
 ## Usage over time
 
-Charts below cover the trailing 7 days: **2026-12-16 23:30 to 2026-12-23 23:30** (PST).
+Charts below cover the trailing 7 days: **2026-12-17 00:00 to 2026-12-24 00:00** (PST).
 
 ![CPU allocation over time](assets/cpu_alloc.png)
 
@@ -93,7 +93,7 @@ GPU-hour estimates credit at most one 30-minute interval per sample; collector o
 
 ![CPU usage vs GPU usage, decayed](assets/cpu_gpu_usage.png)
 
-One point per user per snapshot (n=321), usage decayed on Slurm's ~7-day fairshare half-life.
+One point per user per snapshot (n=322), usage decayed on Slurm's ~7-day fairshare half-life.
 
 GPU usage is weighted into fairshare priority on this cluster (`TRESBillingWeights`/`PriorityWeightTRES` set).
 
