@@ -2,8 +2,8 @@
 
 Automated GPU/CPU/queue utilization tracker for `hopper.cluster`, updated every 30 minutes by cron. Usernames are anonymized to a stable per-account pseudonym; lab names are real.
 
-Last updated: 2026-12-24T06:00:04-08:00
-Samples: 6721 queue snapshots total (336 in the last 7 days), 6460 GPU snapshots total (324 in the last 7 days)
+Last updated: 2026-12-24T06:30:05-08:00
+Samples: 6722 queue snapshots total (336 in the last 7 days), 6461 GPU snapshots total (325 in the last 7 days)
 
 ## Resources
 
@@ -71,7 +71,7 @@ Based on 142 days of history so far, `hopper.cluster` has historically been most
 
 ## Usage over time
 
-Charts below cover the trailing 7 days: **2026-12-17 06:00 to 2026-12-24 06:00** (PST).
+Charts below cover the trailing 7 days: **2026-12-17 06:30 to 2026-12-24 06:30** (PST).
 
 ![CPU allocation over time](assets/cpu_alloc.png)
 
@@ -93,7 +93,7 @@ GPU-hour estimates credit at most one 30-minute interval per sample; collector o
 
 ![CPU usage vs GPU usage, decayed](assets/cpu_gpu_usage.png)
 
-One point per user per snapshot (n=334), usage decayed on Slurm's ~7-day fairshare half-life.
+One point per user per snapshot (n=335), usage decayed on Slurm's ~7-day fairshare half-life.
 
 GPU usage is weighted into fairshare priority on this cluster (`TRESBillingWeights`/`PriorityWeightTRES` set).
 
