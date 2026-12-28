@@ -2,8 +2,8 @@
 
 Automated GPU/CPU/queue utilization tracker for `hopper.cluster`, updated every 30 minutes by cron. Usernames are anonymized to a stable per-account pseudonym; lab names are real.
 
-Last updated: 2026-12-27T16:30:11-08:00
-Samples: 6886 queue snapshots total (336 in the last 7 days), 6625 GPU snapshots total (335 in the last 7 days)
+Last updated: 2026-12-27T17:00:12-08:00
+Samples: 6887 queue snapshots total (336 in the last 7 days), 6626 GPU snapshots total (335 in the last 7 days)
 
 ## Resources
 
@@ -18,11 +18,11 @@ Samples: 6886 queue snapshots total (336 in the last 7 days), 6625 GPU snapshots
 
 - **0.1%** (last 7 days) vs **50.8%** (all time) of the cluster's 60 GPUs allocated, averaged across samples
 - **59.0%** (last 7 days) vs **66.6%** (all time) average observed `nvidia-smi` utilization *when* a GPU is allocated to a job
-- **48.6%** (last 7 days) vs **81.8%** (all time) average cgroup CPU utilization *when* a CPU is allocated to a job
+- **48.7%** (last 7 days) vs **81.7%** (all time) average cgroup CPU utilization *when* a CPU is allocated to a job
 
 ## Most open times
 
-Based on 145 days of history so far, `hopper.cluster` has historically been most open on **Sundays** (46.5% of GPUs allocated on average) and around **08:00-09:00** (48.0% of GPUs allocated on average). Recomputed from all-time data on every cron tick, so it sharpens as more history accumulates.
+Based on 145 days of history so far, `hopper.cluster` has historically been most open on **Sundays** (46.4% of GPUs allocated on average) and around **08:00-09:00** (48.0% of GPUs allocated on average). Recomputed from all-time data on every cron tick, so it sharpens as more history accumulates.
 
 ## Per lab / per user
 
@@ -72,7 +72,7 @@ Based on 145 days of history so far, `hopper.cluster` has historically been most
 
 ## Usage over time
 
-Charts below cover the trailing 7 days: **2026-12-20 16:30 to 2026-12-27 16:30** (PST).
+Charts below cover the trailing 7 days: **2026-12-20 17:00 to 2026-12-27 17:00** (PST).
 
 ![CPU allocation over time](assets/cpu_alloc.png)
 
