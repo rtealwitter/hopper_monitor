@@ -2,8 +2,8 @@
 
 Automated GPU/CPU/queue utilization tracker for `hopper.cluster`, updated every 30 minutes by cron. Usernames are anonymized to a stable per-account pseudonym; lab names are real.
 
-Last updated: 2026-12-27T22:30:09-08:00
-Samples: 6898 queue snapshots total (336 in the last 7 days), 6637 GPU snapshots total (335 in the last 7 days)
+Last updated: 2026-12-27T23:00:08-08:00
+Samples: 6899 queue snapshots total (336 in the last 7 days), 6638 GPU snapshots total (335 in the last 7 days)
 
 ## Resources
 
@@ -72,7 +72,7 @@ Based on 145 days of history so far, `hopper.cluster` has historically been most
 
 ## Usage over time
 
-Charts below cover the trailing 7 days: **2026-12-20 22:30 to 2026-12-27 22:30** (PST).
+Charts below cover the trailing 7 days: **2026-12-20 23:00 to 2026-12-27 23:00** (PST).
 
 ![CPU allocation over time](assets/cpu_alloc.png)
 
@@ -102,6 +102,7 @@ GPU usage is weighted into fairshare priority on this cluster (`TRESBillingWeigh
 
 Dated snapshots of this dashboard, one per fully-elapsed calendar week:
 
+- [2026-12-21_2026-12-27](archive/2026-12-21_2026-12-27/README.md)
 - [2026-12-14_2026-12-20](archive/2026-12-14_2026-12-20/README.md)
 - [2026-12-07_2026-12-13](archive/2026-12-07_2026-12-13/README.md)
 - [2026-11-30_2026-12-06](archive/2026-11-30_2026-12-06/README.md)
