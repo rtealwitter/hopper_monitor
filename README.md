@@ -2,8 +2,8 @@
 
 Automated GPU/CPU/queue utilization tracker for `hopper.cluster`, updated every 30 minutes by cron. Usernames are anonymized to a stable per-account pseudonym; lab names are real.
 
-Last updated: 2027-01-01T04:30:02-08:00
-Samples: 7102 queue snapshots total (336 in the last 7 days), 6839 GPU snapshots total (334 in the last 7 days)
+Last updated: 2027-01-01T05:00:02-08:00
+Samples: 7103 queue snapshots total (336 in the last 7 days), 6839 GPU snapshots total (333 in the last 7 days)
 
 ## Resources
 
@@ -16,9 +16,9 @@ Samples: 7102 queue snapshots total (336 in the last 7 days), 6839 GPU snapshots
 
 ## Headline
 
-- **0.0%** (last 7 days) vs **49.3%** (all time) of the cluster's 60 GPUs allocated, averaged across samples
+- **0.0%** (last 7 days) vs **49.2%** (all time) of the cluster's 60 GPUs allocated, averaged across samples
 - **0.0%** (last 7 days) vs **66.6%** (all time) average observed `nvidia-smi` utilization *when* a GPU is allocated to a job
-- **57.0%** (last 7 days) vs **80.5%** (all time) average cgroup CPU utilization *when* a CPU is allocated to a job
+- **56.9%** (last 7 days) vs **80.5%** (all time) average cgroup CPU utilization *when* a CPU is allocated to a job
 
 ## Most open times
 
@@ -72,7 +72,7 @@ Based on 150 days of history so far, `hopper.cluster` has historically been most
 
 ## Usage over time
 
-Charts below cover the trailing 7 days: **2026-12-25 04:30 to 2027-01-01 04:30** (PST).
+Charts below cover the trailing 7 days: **2026-12-25 05:00 to 2027-01-01 05:00** (PST).
 
 ![CPU allocation over time](assets/cpu_alloc.png)
 
